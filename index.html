@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Birthday 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fx"></canvas>
+  <div id="floaters"></div>
+
+  <!-- Tap-to-enter screen (also unlocks music on phones) -->
+  <div id="gate">
+    <div class="gate-box">
+      <p>A little something for</p>
+      <h2 class="nm">Tolulope Deborah Akande</h2>
+      <button id="enterBtn">Tap to open 🎁</button>
+    </div>
+  </div>
+
+  <button id="musicBtn" aria-label="Toggle music">🎵</button>
+  <audio id="bgm" loop preload="auto"><source src="music/tems-love-me-jeje.mp3" type="audio/mpeg"></audio>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="tag">2 · 12 · 2026</p>
+    <h1><span>Happy</span><span>Birthday</span></h1>
+    <p class="script nm">Babe</p>
+    <div class="polaroids">
+      <figure class="pol p1"><img src="images/her1.png" alt=""></figure>
+      <figure class="pol p2"><img src="images/her2.png" alt=""></figure>
+      <figure class="pol p3"><img src="images/her3.png" alt=""></figure>
+    </div>
+    <div class="scroll-hint">scroll down ↓</div>
+  </section>
+
+  <!-- AGE -->
+  <section class="age reveal">
+    <p class="tag">Today you turn</p>
+    <div class="big25">25</div>
+    <p class="script">and you're only getting better ✨</p>
+  </section>
+
+  <!-- MESSAGE CARD -->
+  <section class="message reveal">
+    <h2 class="sec-title">A message for you</h2>
+    <p class="sub">Tap the card to open 💌</p>
+    <div class="card" id="card">
+      <span class="card-label">🔒 For you</span>
+    </div>
+  </section>
+
+  <!-- MOMENTS -->
+  <section class="moments">
+    <h2 class="sec-title reveal">Beautiful you</h2>
+    <div class="grid">
+      <figure class="reveal"><img src="images/her3.png" alt=""><figcaption>Queen energy 👑</figcaption></figure>
+      <figure class="reveal"><img src="images/her1.png" alt=""><figcaption>Always glowing ✨</figcaption></figure>
+      <figure class="reveal"><img src="images/her2.png" alt=""><figcaption>My favorite view 💖</figcaption></figure>
+      <!-- Edited 25 cake photo later:
+      <figure class="reveal"><img src="images/cake25.jpg" alt=""><figcaption>Cake time 🎂</figcaption></figure> -->
+    </div>
+  </section>
+
+  <!-- WISH -->
+  <section class="wish reveal">
+    <h2 class="sec-title">Make a wish</h2>
+    <div class="cake" id="cake">
+      <div class="candles">
+        <div class="candle">2<i class="flame"></i></div>
+        <div class="candle">5<i class="flame"></i></div>
+      </div>
+      <div class="tier t1"></div>
+      <div class="tier t2"></div>
+      <div class="plate"></div>
+    </div>
+    <p class="sub" id="wishText">Tap the candles to blow them out</p>
+  </section>
+
+  <footer>
+    <p class="script">Happy Birthday, <span class="nm">Babe</span> 💖</p>
+    <p class="small">Made with love, just for you</p>
+  </footer>
+
+  <!-- DOB LOCK -->
+  <div class="modal" id="lockModal">
+    <div class="modal-box">
+      <h3>🔒 Unlock your message</h3>
+      <p class="sub">Type your date of birth</p>
+      <input id="dob" inputmode="numeric" placeholder="DD/MM/YYYY" autocomplete="off">
+      <p class="err" id="err"></p>
+      <button id="unlockBtn">Unlock 💌</button>
+      <button class="ghost" data-close>Cancel</button>
+    </div>
+  </div>
+
+  <!-- THE LETTER -->
+  <div class="modal" id="letterModal">
+    <div class="modal-box letter">
+      <h3>Happy Birthday, My Love 💘🫶</h3>
+      <div class="letter-text">
+        <p>Today is a special day, not just because it's your birthday, but because the world was blessed with someone as beautiful, strong, and special as you. I want you to know that even if things aren't perfect right now, your life means so much to me and to everyone around you. You are truly one of a kind, and I thank God every day for bringing you into my life.</p>
+
+      <p>I love you so much, and I mean that from the deepest part of my heart. No matter what life brings, I'll always be here to support you, to care for you, and to walk this journey with you. You are not alone, and you'll never be alone. I'm with you, always.</p>
+
+      <p>My prayer for you today is that God blesses you with peace, joy, and strength to overcome every challenge. May He open doors that no one can shut, and may your heart be filled with hope, happiness, and love not just today, but always.</p>
+
+      <p>Please don't ever forget how special you are. You're a light, even when you don't feel it. You inspire more than you know, and I believe in you endlessly.</p>
+
+      <p>Enjoy your day, my queen. You deserve the very best.</p>
+      </div>
+      <p class="sign">With all my love,<br>Shobande Abraham</p>
+      <button data-close>Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
